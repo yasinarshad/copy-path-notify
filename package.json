@@ -1,0 +1,50 @@
+{
+  "name": "copy-path-notify",
+  "displayName": "Copy Path with Notification",
+  "description": "Visual feedback when copying file paths - shows a brief status bar notification confirming the copy action",
+  "version": "1.0.0",
+  "publisher": "YasinArshad",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yasinarshad/copy-path-notify"
+  },
+  "icon": "images/icon.png",
+  "galleryBanner": {
+    "color": "#2D3748",
+    "theme": "dark"
+  },
+  "engines": {
+    "vscode": "^1.74.0"
+  },
+  "categories": ["Other"],
+  "keywords": ["copy", "path", "notification", "clipboard", "feedback"],
+  "activationEvents": [],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "copyPathNotify.copyPath",
+        "title": "Copy Path (with notification)"
+      },
+      {
+        "command": "copyPathNotify.copyRelativePath",
+        "title": "Copy Relative Path (with notification)"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "copyPathNotify.copyPath",
+        "key": "ctrl+shift+c",
+        "mac": "cmd+shift+c",
+        "when": "explorerViewletFocus"
+      },
+      {
+        "command": "copyPathNotify.copyRelativePath",
+        "key": "ctrl+alt+c",
+        "mac": "cmd+alt+c",
+        "when": "explorerViewletFocus"
+      }
+    ]
+  },
+  "license": "MIT"
+}
