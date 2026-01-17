@@ -2,7 +2,7 @@
   "name": "copy-path-notify",
   "displayName": "Copy Path with Notification",
   "description": "Visual feedback when copying file paths - shows a brief status bar notification confirming the copy action",
-  "version": "1.0.0",
+  "version": "1.1.1",
   "publisher": "YasinArshad",
   "repository": {
     "type": "git",
